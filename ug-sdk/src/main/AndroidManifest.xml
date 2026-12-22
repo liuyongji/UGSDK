@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- 网络权限 -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+
+    <application>
+        <!-- 登录流程Activity -->
+        <activity
+            android:name="com.ug.sdk.ui.activities.LoginActivity"
+            android:theme="@style/UGSDKTheme"
+            android:configChanges="orientation|screenSize|keyboardHidden"
+            android:exported="false" />
+
+        <!-- 注册流程Activity -->
+        <activity
+            android:name="com.ug.sdk.ui.activities.RegisterActivity"
+            android:theme="@style/UGSDKTheme"
+            android:configChanges="orientation|screenSize|keyboardHidden"
+            android:exported="false" />
+
+        <!-- 游客升级Activity -->
+        <activity
+            android:name="com.ug.sdk.ui.activities.GuestUpgradeActivity"
+            android:theme="@style/UGSDKTheme"
+            android:configChanges="orientation|screenSize|keyboardHidden"
+            android:exported="false" />
+
+        <!-- 支付流程Activity -->
+        <activity
+            android:name="com.ug.sdk.ui.activities.PayActivity"
+            android:theme="@style/UGSDKTheme"
+            android:configChanges="orientation|screenSize|keyboardHidden"
+            android:exported="false" />
+
+        <!-- 重置密码Activity -->
+        <activity
+            android:name="com.ug.sdk.ui.activities.ResetPasswordActivity"
+            android:theme="@style/UGSDKTheme"
+            android:configChanges="orientation|screenSize|keyboardHidden"
+            android:exported="false" />
+
+        <!-- 通用WebView容器 -->
+        <activity
+            android:name="com.ug.sdk.ui.activities.WebViewActivity"
+            android:theme="@style/UGSDKTheme"
+            android:configChanges="orientation|screenSize|keyboardHidden"
+            android:exported="false" />
+    </application>
+</manifest>

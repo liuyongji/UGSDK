@@ -1,0 +1,38 @@
+apply plugin: 'com.android.library'
+
+android {
+    namespace 'com.ug.support.appsflyer'
+    compileSdk rootProject.ext.compileSdkVersion
+
+    defaultConfig {
+        minSdk rootProject.ext.minSdkVersion
+        targetSdk rootProject.ext.targetSdkVersion
+        consumerProguardFiles "consumer-rules.pro"
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+}
+
+dependencies {
+    implementation project(':ug-common')
+    implementation project(':ug-common-data')
+    implementation project(':ug-common-plugin')
+    implementation "androidx.annotation:annotation:1.6.0"
+
+    // AppsFlyer SDK
+    // 最新版本: https://mvnrepository.com/artifact/com.appsflyer/af-android-sdk
+    implementation 'com.appsflyer:af-android-sdk:6.12.1'
+    
+    // Google Play Install Referrer (提高归因准确性)
+    implementation 'com.android.installreferrer:installreferrer:2.2'
+}

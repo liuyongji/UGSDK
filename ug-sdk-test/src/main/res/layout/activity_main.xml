@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="UGSDK Demo"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:padding="12dp" />
+
+        <TextView
+            android:id="@+id/tv_status"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Status: Not Initialized"
+            android:textSize="14sp"
+            android:padding="8dp"
+            android:background="#FFE0E0E0" />
+
+        <TextView
+            android:id="@+id/tv_user_info"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="User: Not logged in"
+            android:textSize="14sp"
+            android:padding="8dp"
+            android:background="#FFF0F0F0" />
+
+        <!-- 初始化 -->
+        <Button
+            android:id="@+id/btn_init"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="1. Init SDK"
+            android:textAllCaps="false" />
+
+        <!-- 登录 -->
+        <Button
+            android:id="@+id/btn_login"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="2. Login (Show UI)"
+            android:textAllCaps="false" />
+
+        <!-- 游客登录 -->
+        <Button
+            android:id="@+id/btn_guest_login"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="3. Guest Login (No UI)"
+            android:textAllCaps="false" />
+
+        <!-- 自动登录 -->
+        <Button
+            android:id="@+id/btn_auto_login"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="4. Auto Login"
+            android:textAllCaps="false" />
+
+        <!-- 登出 -->
+        <Button
+            android:id="@+id/btn_logout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="5. Logout"
+            android:textAllCaps="false" />
+
+        <!-- 支付 -->
+        <Button
+            android:id="@+id/btn_pay"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="6. Pay (100 Diamonds - $9.99)"
+            android:textAllCaps="false" />
+
+        <!-- 用户中心 -->
+        <Button
+            android:id="@+id/btn_user_center"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="7. Open User Center"
+            android:textAllCaps="false" />
+
+        <!-- 游客升级 -->
+        <Button
+            android:id="@+id/btn_guest_upgrade"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="8. Guest Upgrade"
+            android:textAllCaps="false" />
+
+        <!-- WebView -->
+        <Button
+            android:id="@+id/btn_webview"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="9. Open WebView (Privacy Policy)"
+            android:textAllCaps="false" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="Powered by UGSDK v1.0.0"
+            android:textSize="12sp"
+            android:gravity="center"
+            android:textColor="#FF999999" />
+
+    </LinearLayout>
+</ScrollView>

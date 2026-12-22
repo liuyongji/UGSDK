@@ -1,0 +1,34 @@
+// Top-level build file for UGSDK
+buildscript {
+    repositories {
+        google()
+        mavenCentral()
+    }
+    dependencies {
+        classpath 'com.android.tools.build:gradle:8.2.2'
+    }
+}
+
+allprojects {
+    repositories {
+        google()
+        mavenCentral()
+    }
+}
+
+// 统一版本管理
+ext {
+    compileSdkVersion = 33
+    minSdkVersion = 21
+    targetSdkVersion = 33
+    buildToolsVersion = "33.0.0"
+
+    // 依赖版本
+    appcompatVersion = "1.6.1"
+    materialVersion = "1.9.0"
+    okhttpVersion = "4.11.0"
+    gsonVersion = "2.10.1"
+    lifecycleVersion = "2.6.1"
+    fragmentVersion = "1.6.1"
+    constraintLayoutVersion = "2.1.4"
+}

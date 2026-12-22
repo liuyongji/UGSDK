@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="UGSDKTheme" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="colorPrimary">@color/ug_primary</item>
+        <item name="colorPrimaryDark">@color/ug_primary_dark</item>
+        <item name="colorAccent">@color/ug_accent</item>
+        <item name="android:windowBackground">@android:color/white</item>
+    </style>
+
+    <color name="ug_primary">#FF2196F3</color>
+    <color name="ug_primary_dark">#FF1976D2</color>
+    <color name="ug_accent">#FFFF5722</color>
+    <color name="ug_white">#FFFFFFFF</color>
+    <color name="ug_black">#FF000000</color>
+    <color name="ug_gray">#FF9E9E9E</color>
+    <color name="ug_divider">#FFE0E0E0</color>
+    <color name="ug_bg">#FFF5F5F5</color>
+</resources>

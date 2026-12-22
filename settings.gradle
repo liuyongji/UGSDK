@@ -1,0 +1,9 @@
+rootProject.name = 'UGSDK'
+
+include ':ug-common'
+include ':ug-common-data'
+include ':ug-common-plugin'
+include ':ug-sdk'
+include ':ug-support-appsflyer'
+include ':ug-support-bugly'
+include ':ug-sdk-test'

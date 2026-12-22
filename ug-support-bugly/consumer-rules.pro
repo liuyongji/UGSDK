@@ -1,0 +1,3 @@
+# Bugly ProGuard Rules
+-dontwarn com.tencent.bugly.**
+-keep public class com.tencent.bugly.**{*;}
